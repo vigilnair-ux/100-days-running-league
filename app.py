@@ -156,11 +156,10 @@ elif code and not st.session_state.registered_name:
                 else:
                     st.error("Could not retrieve your Strava profile.")
 
-        except Exception:
-            st.error(
-                "Registration could not be completed. "
-                "Please try again."
-            )
+        except Exception as e:
+    st.error("Registration failed. Technical details:")
+    st.write("Error type:", type(e).__name__)
+    st.code(str(e)[:1000])
 
 
 # Registration confirmation
