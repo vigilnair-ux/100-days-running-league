@@ -6,7 +6,7 @@ st.set_page_config(
     page_icon="🏃",
     layout="wide"
 )
-t.title("🏃 100 Days Running League – 2027")
+st.title("🏃 100 Days Running League – 2027")
 st.subheader("100 Days. 3 Sick Passes. One Challenge.")
 
 start_date = date(2027, 1, 3)
